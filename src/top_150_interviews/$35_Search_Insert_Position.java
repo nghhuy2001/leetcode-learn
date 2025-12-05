@@ -1,0 +1,18 @@
+package top_150_interviews;
+
+public class $35_Search_Insert_Position {
+	public static int searchInsert(int[] nums, int target) {
+		for(int i=0; i<nums.length; i++) {
+			if(nums[i] >= target) return i;
+		}
+		return nums.length;
+	}
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		int [] nums = {1,3,5,6};
+		int target = 7;
+		System.out.println(searchInsert(nums, target));
+	}
+
+}
